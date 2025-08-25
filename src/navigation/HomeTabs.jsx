@@ -7,7 +7,7 @@ import HomeScreen from "../screens/HomeScreen";
 import ServiceScreen from "../screens/ServiceScreen";
 import ProductScreen from "../screens/ProductScreen";
 import PlayScreen from "../screens/PlayScreen";
-import ProfileScreen from "../screens/ProfileScreen";
+// import ProfileScreen from "../screens/ProfileScreen";
 
 const Tab = createBottomTabNavigator();
 
@@ -38,7 +38,7 @@ export default function HomeTabs() {
           else if (route.name === "OurProducts") icon = "inventory";
           else if (route.name === "Play") icon = "play-circle-filled";
           else if (route.name === "Locker") icon = "lock"; // Added Locker icon
-          else if (route.name === "Profile") icon = "person";
+          // else if (route.name === "Profile") icon = "person";
           return <Icon name={icon} size={size} color={color} />;
         },
       })}
@@ -52,7 +52,7 @@ export default function HomeTabs() {
       />
       <Tab.Screen name="Play" component={PlayScreen} />
       <Tab.Screen name="Locker" component={LockerScreen} />
-      <Tab.Screen name="Profile" component={ProfileScreen} />
+      {false && <Tab.Screen name="Profile" component={ProfileScreen} />}
     </Tab.Navigator>
   );
 }

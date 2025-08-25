@@ -31,13 +31,13 @@ const Home = (props) => {
 
 const styles = StyleSheet.create({
   container: {
-    marginHorizontal: width * 0.1, // 10% margin
-    marginTop: height * 0.15,      // 15% top margin
+    marginHorizontal: width * 0.1, 
+    marginTop: height * 0.15,      
     alignItems: 'center',
   },
   title: {
     color: 'white',
-    fontSize: width * 0.12, // responsive font size
+    fontSize: width * 0.12, 
     marginBottom: 20,
     fontWeight: 'bold',
     textAlign: 'center',
